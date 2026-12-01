@@ -1,0 +1,14 @@
+[project]
+name = "advent-of-code-2026"
+version = "0"
+classifiers = ["Private :: Do Not Upload"]
+requires-python = "~=3.15.0"
+
+[tool.ruff]
+fix = true
+show-fixes = true
+output-format = "full"
+
+[tool.ruff.lint.isort]
+force-single-line = true
+order-by-type = false
